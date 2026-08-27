@@ -1,0 +1,24 @@
+{% extends "auctions/layout.html" %}
+
+{% block body %}
+
+<div class="container mt-4">
+
+    <h2>{{ category.name }}</h2>
+
+    {% for listing in listings %}
+
+        <div>
+            <a href="{% url 'listing' listing.id %}">
+                {{ listing.title }}
+            </a>
+            - ${{ listing.current_price }}
+        </div>
+
+    {% empty %}
+        <p>No listings in this category.</p>
+    {% endfor %}
+
+</div>
+
+{% endblock %}

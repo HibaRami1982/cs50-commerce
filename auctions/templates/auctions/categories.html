@@ -1,0 +1,21 @@
+{% extends "auctions/layout.html" %}
+
+{% block body %}
+
+<div class="container mt-4">
+
+    <h2>Categories</h2>
+
+    {% for category in categories %}
+
+        <div>
+            <a href="{% url 'category' category.id %}">
+                {{ category.name }}
+            </a>
+        </div>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}

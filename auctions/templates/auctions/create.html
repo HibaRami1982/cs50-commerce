@@ -1,0 +1,39 @@
+{% extends "auctions/layout.html" %}
+
+{% block body %}
+
+<div class="container mt-4">
+
+    <h2>Create Listing</h2>
+
+    <form method="post">
+        {% csrf_token %}
+
+        <input name="title" class="form-control" placeholder="Title">
+        <br>
+
+        <textarea name="description" class="form-control" placeholder="Description"></textarea>
+        <br>
+
+        <input name="starting_bid" class="form-control" placeholder="Starting Bid">
+        <br>
+
+        <input name="image_url" class="form-control" placeholder="Image URL">
+        <br>
+
+        <h5>Categories</h5>
+
+        {% for category in categories %}
+            <input type="checkbox" name="categories" value="{{ category.id }}">
+            {{ category.name }} <br>
+        {% endfor %}
+
+        <br>
+
+        <button class="btn btn-success">Create</button>
+
+    </form>
+
+</div>
+
+{% endblock %}
