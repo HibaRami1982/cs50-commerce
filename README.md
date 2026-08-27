@@ -60,3 +60,98 @@ cs50-commerce/
 │
 ├── manage.py
 └── .gitignore
+````
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/HibaRami1982/cs50-commerce.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd cs50-commerce
+```
+
+Install Django if necessary:
+
+```bash
+pip install django
+```
+
+Apply the migrations:
+
+```bash
+python manage.py migrate
+```
+
+Start the development server:
+
+```bash
+python manage.py runserver
+```
+
+Open the application in your browser at:
+
+```text
+http://127.0.0.1:8000/
+```
+
+## How It Works
+
+### Listings
+
+Users can create auction listings by providing information such as a title, description, starting bid, category, and optional image.
+
+### Bidding
+
+Users can place bids on active listings. A bid must meet the requirements defined by the application.
+
+### Watchlist
+
+Users can add interesting listings to their personal watchlist and easily access them later.
+
+### Categories
+
+Listings can be organized and filtered by category, making it easier to discover relevant items.
+
+### Comments
+
+Authenticated users can participate in discussions by adding comments to listings.
+
+### Auction Closing
+
+The listing owner can close an active auction. When an auction is closed, the highest bidder becomes the winner.
+
+## Learning Objectives
+
+This project demonstrates practical experience with:
+
+* Django models and relationships
+* Django views and URL routing
+* Templates and template inheritance
+* User authentication
+* Forms and validation
+* Database operations
+* CRUD functionality
+* Static files
+* Session-based user interactions
+* Building a complete web application
+
+## Course
+
+This project was completed as part of:
+
+**CS50's Web Programming with Python and JavaScript**
+
+by Harvard University.
+
+## Author
+
+**Hiba Rami**
+
+GitHub: [https://github.com/HibaRami1982](https://github.com/HibaRami1982)
+
